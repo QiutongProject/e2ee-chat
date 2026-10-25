@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+*.sqlite3
+staticfiles/
+.pytest_cache/
+.ruff_cache/

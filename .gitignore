@@ -1,0 +1,33 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+# The backend secret template could not be verified under the DSH credential
+# fence; do not commit it until it contains only placeholders.
+backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+staticfiles/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Vite / Playwright
+node_modules/
+.pnpm-store/
+dist/
+coverage/
+test-results/
+playwright-report/
+
+# Local unrelated media-render scratch directory
+mp4render/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

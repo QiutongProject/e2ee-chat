@@ -1,0 +1,11 @@
+# pnpm 11 project settings.
+#
+# hoisted: flat node_modules.  On Windows, Node resolves Vite through
+#   node_modules/vite and must see rollup/esbuild as siblings; pnpm's isolated
+#   junction layout makes that lookup fail.
+#
+# allowBuilds: esbuild's postinstall selects the platform binary.  pnpm 10+
+#   blocks lifecycle scripts unless explicitly approved.
+nodeLinker: hoisted
+allowBuilds:
+  esbuild: true
